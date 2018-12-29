@@ -4,5 +4,6 @@ This project is the android application which is developed for techno-cultural f
 You can checkout app https://play.google.com/store/apps/details?id=com.usharama.yourfest2019
 
 use the Android studio versio 3.0 canary 3
+
 password : 123456
 key : urcet

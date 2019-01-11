@@ -50,7 +50,9 @@ public class Cultural extends AppCompatActivity {
         events = new ArrayList<>();
         events.add(new Event(
                 " Short Film contest",
-                " <b class=\"text-danger\">Event Co-ordinator: Mr. B Phani Ranga Raja,EEE,  Ph:9032916581 </b><br>\n" +
+                " <b class=\"text-danger\">Event Co-ordinator: Dr. P.V.Dharmarajan,TnP,  Ph:8247865171 </b><br>\n" +
+                        "<p>Email: dharmarajan.vaid@gmail.com </p>"+
+                        "<strong>venue : R - 301 </strong>"+
                         "                                        <p>\n" +
                         "                                            <strong><u>Short film Mania</u></strong>:&nbsp; Max. time limit is <b>10 mins</b>.</p>\n" +
                         "                                        <p>\n" +
@@ -75,6 +77,7 @@ public class Cultural extends AppCompatActivity {
         events.add(new Event(
                 "Best Singer (solo)",
                 "<b class=\"text-danger\">Event Co-ordinator: Mr B S Vara Prasad, CSE,  Ph:9948861777 </b><br>\n" +
+                       " <strong>venue : U-303 </strong>"+
                         "                                        <br> Prizes will be awarded separately for <b>Male singer</b> and <b>Female singer</b>.<br>\n" +
                         "                                        <br> <b> Rules:</b><br>\n" +
                         "                                        should not use back ground music   \n" +
@@ -85,6 +88,7 @@ public class Cultural extends AppCompatActivity {
         events.add(new Event(
                 " Best Dancer (solo)",
                 "<b class=\"text-danger\">Event Co-ordinator: Mr P Kishore Kumar, Chemistry,  Ph:9949924856 </b><br>\n" +
+                        "<strong>venue : U- Seminar Hall </strong>"+
                         "                                        <br>\n" +
                         "                                        Prizes will be awarded separately for <b>Male Dancer</b> and <b>Female Dancer</b>.<br>\n" +
                         "                                        <b> Rules:</b><br>\n" +
@@ -96,6 +100,7 @@ public class Cultural extends AppCompatActivity {
         events.add(new Event(
                 " Telugu ammai contest ",
                 " <h4 class=\"text-center\"> Telugu Ammai contest </h4>\n" +
+                        "<strong>venue : R - Seminar Hall </strong>"+
                         "                                        <b class=\"text-danger\">Event Co-ordinator:Ms K.Nitya, ECE,  Ph:98885571089 </b><br>\n" +
                         "                                        <br><br><b> Rules:</b><br>\n" +
                         "                                        Will be intimated at the time of event.",
@@ -109,6 +114,7 @@ public class Cultural extends AppCompatActivity {
         events.add(new Event(
                 "Rangoli",
                 " <b class=\"text-danger\">Event Co-ordinator:Ms M Naga Deepthi , Maths,  Ph:9866920172 </b><br>\n" +
+                        "<strong>venue :In-front of U&R-block </strong>"+
                         "                                        <br><br> <b> Rules:</b><br>\n" +
                         "                                        A group of two members ( participants should bring their materials)",
                 R.drawable.rangoli_contest
@@ -116,6 +122,7 @@ public class Cultural extends AppCompatActivity {
         events.add(new Event(
                 " Talkathon",
                 " <b class=\"text-danger\">Event Co-ordinator:Ms M Revathi Devi , English,  Ph:8106146054 </b><br>\n" +
+                        "<strong>venue : R - 102 </strong>"+
                         "                     <b> Rules:</b><br>\n" +
                         "                                        Should be presented on the day of event",
                 R.drawable.talkathon
@@ -123,6 +130,7 @@ public class Cultural extends AppCompatActivity {
         events.add(new Event(
                 "Telugu Velugu",
                 " <b class=\"text-danger\">Event Co-ordinator: Dr P.Ramesh Babu  , English,  Ph:7396181081 </b><br>\n" +
+                        "<strong>venue : R - 103 </strong>"+
                         "                                        <p style=\"margin-left: 0.75in;\">\n" +
                         "                                            (a)&nbsp;&nbsp;&nbsp; Padaghuri</p>\n" +
                         "                                        <p style=\"margin-left: 0.75in;\">\n" +
@@ -140,6 +148,7 @@ public class Cultural extends AppCompatActivity {
                 "Spot Photography and Selfies ",
                 " <b class=\"text-danger\">Event Co-ordinator:Mr E Ramakrishna Reddy ,ECE,  Ph:9502251501 </b><br>\n" +
                         "                                        <b class=\"text-danger\">Student Co-ordinator:Mr Ch.S.M.Pushpak ,CSE,  Ph:7032522463 </b><br>\n" +
+                      "  <strong>venue : R - 101 </strong>"+
                         "                                        <br><br> <b> Rules:</b><br>\n" +
                         "\n" +
                         "                                        <p>Cameras/Mobile phones</p> \n" +
@@ -152,25 +161,23 @@ public class Cultural extends AppCompatActivity {
                         " ",
                 R.drawable.spot_photography
         ));
-        events.add(new Event("PUBG Battle Royale",
+        events.add(new Event("Spot the Case",
                 " <p style=\"margin-top: 4.5pt;\"><strong><span style=\"font-size: 14.0pt; font-family: 'Calibri','sans-serif'; color: red;\">Staff Co-ordinator</span></strong><span style=\"font-size: 14.0pt; font-family: 'Calibri','sans-serif'; color: red;\">:</span></p>\n" +
-                        "                    <p style=\"line-height: 13.6pt;\">K . Subba Rao Ph: 970546638</p>\n" +
-                        "                    <p style=\"line-height: 13.6pt;\"><span style=\"font-family: 'Calibri','sans-serif';\">&nbsp;</span></p>\n" +
-                        "                    <p style=\"line-height: 13.6pt;\"><strong><span style=\"font-size: 14.0pt; font-family: 'Calibri','sans-serif'; color: red;\">Student Co-ordinator</span></strong><span style=\"font-size: 14.0pt; font-family: 'Calibri','sans-serif'; color: red;\">:</span></p>\n" +
-                        "                    <p>K.Venkat Sai Ph: 9398591769</p>\n" +
-                        "                    <p>&nbsp;</p>\n" +
-                        "                    <p><strong><span style=\"font-size: 14.0pt; font-family: 'Calibri','sans-serif'; color: red;\">Description :</span></strong></p>\n" +
-                        "                    <p><span style=\"font-family: 'Calibri','sans-serif';\">All are welcome.</span></p>\n" +
-                        "                    <p><span style=\"font-family: 'Calibri','sans-serif';\">Joining Fee - 100 per Person</span></p>\n" +
-                        "                    <p><span style=\"font-family: 'Calibri','sans-serif';\">&nbsp;</span></p>" +
-                        "\t\t<p>\n</p>" +
-                        "\t\t<p>\n</p>" +
-                        "\t\t<p>\n</p>" +
-                        "\t\t\n\n\n\n\n  " ,
-                R.drawable.pubg));
+                        " <p>Dr.P.RAMESH </p>"+
+                "<p><strong>Student Co-ordinators</strong></span>: <p> K.VENKAT SAI (9398591769)</p>"+
+                       " <strong>venue : R-203</strong>"+
+                        "<p>Number of Participants: 6</p>"+
+                        "<p><strong>Rules and Regulations:</strong></p>"+
+                        "<p> 1. One question for each member</p>"+
+                        "<p> 2.Answer the question within the time.</p>"+
+                        "<p> 3.Discussions are allowed in the given time period.</p>"+
+                        "",
+                R.drawable.spot));
+
         events.add(new Event(
                 " Dubsmash",
                 " <b class=\"text-danger\">Event Co-ordinator: Mr T Anil Kumar ,Chemistry,  Ph:9985148232 </b><br>\n" +
+                        "<strong>venue : R - 504 </strong>"+
                         "                                        <br><br><b> Rules:</b><br>\n" +
                         "\n" +
                         "                                        <p>Videos should be less than 5 minutes</p> \n" +

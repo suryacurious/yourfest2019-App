@@ -12,40 +12,37 @@
         android:supportsRtl="true"
         android:theme="@style/AppTheme">
         <activity
-            android:name="com.usharama.yourfest2019.activities.MainActivity"
+            android:name=".activities.MainActivity"
             android:label="@string/app_name"
-            android:theme="@style/Theme.AppCompat.Light.NoActionBar">
-
-        </activity>
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
         <activity
-            android:name="com.usharama.yourfest2019.activities.Technical"
+            android:name=".activities.Technical"
             android:label="@string/title_activity_technical"
-            android:parentActivityName="com.usharama.yourfest2019.activities.MainActivity"
+            android:parentActivityName=".activities.MainActivity"
             android:theme="@style/AppTheme.NoActionBar">
             <meta-data
                 android:name="android.support.PARENT_ACTIVITY"
                 android:value="com.usharama.yourfest2019.activities.MainActivity" />
         </activity>
         <activity
-            android:name="com.usharama.yourfest2019.activities.Cultural"
+            android:name=".activities.Cultural"
             android:label="@string/title_activity_cultural"
-            android:parentActivityName="com.usharama.yourfest2019.activities.MainActivity"
+            android:parentActivityName=".activities.MainActivity"
             android:theme="@style/AppTheme.NoActionBar">
             <meta-data
                 android:name="android.support.PARENT_ACTIVITY"
                 android:value="com.usharama.yourfest2019.activities.MainActivity" />
         </activity>
         <activity
-            android:name="com.usharama.yourfest2019.activities.Register"
+            android:name=".activities.Register"
             android:label="@string/title_activity_register"
-            android:parentActivityName="com.usharama.yourfest2019.activities.MainActivity"
+            android:parentActivityName=".activities.MainActivity"
             android:theme="@style/AppTheme.NoActionBar">
             <meta-data
                 android:name="android.support.PARENT_ACTIVITY"
                 android:value="com.usharama.yourfest2019.activities.MainActivity" />
         </activity>
-        <activity android:name="com.usharama.yourfest2019.activities.SplashScreen"
-            >
+        <activity android:name=".activities.SplashScreen">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 

@@ -594,7 +594,8 @@ public class Technical extends AppCompatActivity {
                     R.drawable.mad));
 
             events.add(new Event("ElctroSpection",
-                        "<p><strong>ROUNDS</span></strong></span></p>"+
+                    "<strong>venue : R-404 </strong>"+
+                            "<p><strong>ROUNDS</span></strong></span></p>"+
                         "<ol>"+
                         "<li>Written Test</span></li>"+
                         "<li>Circuit Mismatch</li>"+
@@ -612,6 +613,7 @@ public class Technical extends AppCompatActivity {
 
             events.add(new Event("Mystery Busters",
                     "<p>Description:</span></strong></span></p>"+
+                            "<strong>venue : R-401 </strong>"+
                             "<ol>"+
                             "<li>Maximum 4 members can form a 1 team</li>"+
                             "<li>Per head registration fee Rs.100</li>"+
@@ -689,6 +691,7 @@ public class Technical extends AppCompatActivity {
                     R.drawable.engineer_ka_mahasangram));
             events.add(new Event(" Best Business Idea",
                     " <b class=\"text-danger\">Event Co-ordinator: Mr. V Kalapna , T&P,  Ph:99894 10208  </b><br>\n" +
+                            " <strong>venue : R-102</strong>"+
                             "                                        <b> Rules:</b><br>\n" +
                             "                                        Should be presented at the time of event.<br>\n" +
                             "                                        Two members per team.\n" +
@@ -732,7 +735,8 @@ public class Technical extends AppCompatActivity {
                             "                                        <p><span style=\"font-family: calibri, sans-serif;\">G.SATWIK,&nbsp; +91 7981138937</span></p>\n" +
                             "                                        <p style=\"margin-top: 4.5pt;\"><span style=\"font-family: calibri, sans-serif;\"><span style=\"font-size: 7.5pt;\"><br style=\"page-break-before: auto;\" /></span> <span style=\"font-size: 12pt;\"><br style=\"page-break-before: auto;\" /></span></span></p>\n" +
                             "                                        <p style=\"line-height: 193%; margin: 4.5pt 184.35pt .0001pt 0in;\"><span style=\"font-family: calibri, sans-serif;\"><strong><span style=\"font-size: 14pt; line-height: 193%; color: red;\">Description :</span></strong></span></p>\n" +
-                            "                                        <p><span style=\"font-family: calibri, sans-serif;\">Code Royale is the event, which brings out the ultimate challenge for the programmer's thinking abilities. This event consists questions based on logics, solutions and syntaxes of (C,C++,JAVA,PYTHON) and continues to basics of advanced concepts of programming (AI,ML and NN). This competition consists of two rounds.</span></p>\n" +
+                            "<strong>venue : CP-LAB-1 </strong>"+
+                            "<p><span style=\"font-family: calibri, sans-serif;\">Code Royale is the event, which brings out the ultimate challenge for the programmer's thinking abilities. This event consists questions based on logics, solutions and syntaxes of (C,C++,JAVA,PYTHON) and continues to basics of advanced concepts of programming (AI,ML and NN). This competition consists of two rounds.</span></p>\n" +
                             "                                        <p><span style=\"font-family: calibri, sans-serif;\">&nbsp;</span></p>\n" +
                             "                                        <p><span style=\"font-family: calibri, sans-serif;\"><strong>ROUND 1</strong>: Contains questions for screening all the contestants on the multiples of 30(Starting from 60 and based on number of participants).</span></p>\n" +
                             "                                        <p><span style=\"font-family: calibri, sans-serif;\"><strong>ROUND 2</strong>: This takes the winning contestants of round one and will be tested with advanced concepts.</span></p>\n" +
@@ -806,6 +810,7 @@ public class Technical extends AppCompatActivity {
                             "                                        <p style=\"tab-stops: 23.55pt;\"><span style=\"font-size: 12.0pt; font-family: 'Calibri','sans-serif';\">M.Siva Sankar Nayak Ph:9177720194</span></p>\n" +
                             "                                        <p style=\"line-height: 13.6pt;\"><strong><span style=\"font-size: 14.0pt; font-family: 'Calibri','sans-serif'; color: red;\">Student Co-ordinator</span></strong><span style=\"font-size: 14.0pt; font-family: 'Calibri','sans-serif'; color: red;\">:</span></p>\n" +
                             "                                        <p><span style=\"font-family: 'Calibri','sans-serif';\">V . Satya Sagar Ph:7674868509</span></p>\n" +
+                            "<strong>venue : CP-LAB-2 </strong>"+
                             "                                        <p style=\"line-height: 193%; margin: 4.5pt 184.35pt .0001pt 0in;\"><strong><span style=\"font-size: 14.0pt; line-height: 193%; font-family: 'Calibri','sans-serif'; color: red;\">Description :</span></strong></p>\n" +
                             "                                        <p style=\"margin-top: .2pt;\"><span style=\"font-family: 'Calibri','sans-serif';\">Crypt your mind event is based on ethical hacking technics of encryption and decryption</span><span style=\"font-family: 'Calibri','sans-serif';\">. This game consists of two rounds. The candidates will be asked to decrypt the given keyword which are encrypted under few conditions. It is an online event. Top two members who passed both rounds will be awarded.</span></p>\n" +
                             "                                        <p><strong><span style=\"font-size: 14.0pt; font-family: 'Calibri','sans-serif'; color: red;\">Rules</span></strong><span style=\"font-size: 14.0pt; font-family: 'Calibri','sans-serif';\">:</span></p>\n" +
@@ -837,6 +842,7 @@ public class Technical extends AppCompatActivity {
                             "                                        <p style=\"tab-stops: 23.55pt;\">&nbsp;</p>\n" +
                             "                                        <p style=\"line-height: 13.6pt;\"><span style=\"font-family: calibri, sans-serif; color: #000000;\"><strong><span style=\"font-size: 14pt;\">Student Co-ordinator</span></strong><span style=\"font-size: 14pt;\">:</span></span></p>\n" +
                             "                                        <p><span style=\"font-family: calibri, sans-serif; color: #000000;\"><span style=\"font-size: 11pt;\">Sai Saran</span><span style=\"font-size: 11pt;\">,CSE,Ph:8074006214</span> </span></p>\n" +
+                            "<strong>venue : CP-LAB-2 </strong>"+
                             "                                        <p><span style=\"color: #000000;\"><span style=\"font-size: 12pt; font-family: calibri, sans-serif;\">Google Master is a event which tests the logical abilities of a person through the searching abilities which is mostly required by any individual in the real world.</span></span></p>\n" +
                             "                                        <p><span style=\"color: #000000;\"><strong><span style=\"font-size: 14pt; font-family: calibri, sans-serif;\">Procedure:</span></strong></span></p>\n" +
                             "                                        <p><span style=\"font-size: 12pt; font-family: calibri, sans-serif; color: #000000;\">The participant is given a set of questions where he free to use all the available resuorces like internet,third party apps etc to retrive the answer.the first person to unbox all the answers will be awarded as the google master.</span></p>\n" +
@@ -879,6 +885,7 @@ public class Technical extends AppCompatActivity {
                             "\t\t\n" +
                             "\t<ol><p><span style=\"font-size: 12pt; font-family: calibri, sans-serif;\">Student coordinators: V.Lalith sai,B.Bharagav Shanker</span></p>\n" +
                             "<p><span style=\"font-size: 12pt; font-family: calibri, sans-serif;\">Phone no: 8978445277,9849437710</span></p>\n" +
+                            " <strong>venue : Near Basket Ball Court</strong>"+
                             "<li><span style=\"font-size: 12pt; font-family: calibri, sans-serif;\"><span style=\"line-height: 150%; color: #222222;\">A&nbsp;<strong>water rocket&nbsp;</strong>is a type of&nbsp;</span><a href=\"https://en.wikipedia.org/wiki/Model_rocket\"><span style=\"line-height: 150%; color: #0b0080; text-decoration: none;\">model rocket&nbsp;</span></a><span style=\"line-height: 150%; color: #222222;\">using&nbsp;</span><a href=\"https://en.wikipedia.org/wiki/Water\"><span style=\"line-height: 150%; color: #0b0080; text-decoration: none;\">water</span></a><span style=\"line-height: 150%; color: #222222;\">&nbsp;as its&nbsp;</span><a href=\"https://en.wikipedia.org/wiki/Reaction_mass\"><span style=\"line-height: 150%; color: #0b0080; text-decoration: none;\">reaction mass</span></a><span style=\"line-height: 150%; color: #222222;\">. </span></span></li>\n" +
                             "<li><span style=\"font-size: 12pt; font-family: calibri, sans-serif;\"><span style=\"line-height: 150%; color: #222222;\"> The water is forced out by a pressurized gas (typically&nbsp;</span><a href=\"https://en.wikipedia.org/wiki/Compressed_air\"><span style=\"line-height: 150%; color: #0b0080; text-decoration: none;\">compressed air</span></a><span style=\"line-height: 150%; color: #222222;\"> only) it operates on the principle of&nbsp;</span><a href=\"https://en.wikipedia.org/wiki/Newton%27s_third_law\"><span style=\"line-height: 150%; color: #0b0080; text-decoration: none;\">Newton's third law of motion</span></a><span style=\"line-height: 150%; color: #222222;\">. </span></span></li>\n" +
                             "<li><span style=\"font-size: 12pt; font-family: calibri, sans-serif;\"><span style=\"line-height: 150%; color: #222222;\"> Water rocket hobbyists typically use one or more plastic&nbsp;</span><a href=\"https://en.wikipedia.org/wiki/Soft_drink\"><span style=\"line-height: 150%; color: #0b0080; text-decoration: none;\">soft drink&nbsp;</span></a><span style=\"line-height: 150%; color: #222222;\">bottle as the rocket's pressure vessel. A variety of designs are possible. </span></span></li>\n" +
@@ -895,6 +902,7 @@ public class Technical extends AppCompatActivity {
             events.add(new Event("3D MODELING MANIA",
                     "<p style=\"margin-bottom: 0.0001pt;\"><span style=\"font-size: 12pt; line-height: 115%; font-family: calibri, sans-serif;\"><span style=\"color: #002060;\"><span style=\"color: #ff0000;\"><strong>CO-ORDINATOR</strong>:</span> N.SAI PAVAN [<strong>8985256626</strong>]</span></span></p>\n" +
                             "<p style=\"margin-bottom: 0.0001pt;\"><span style=\"font-size: 12pt; line-height: 115%; font-family: calibri, sans-serif; color: #002060;\"><strong><span style=\"color: #ff0000;\">Number of Participants</span></strong>: 1</span></p>\n" +
+                            "<strong>venue : U-305 </strong>"+
                             "<p style=\"margin-bottom: .0001pt;\"><span style=\"font-size: 12pt; line-height: 115%; font-family: calibri, sans-serif; color: #ff0000;\"><strong><u>Rules and Guidelines:</u></strong></span></p>\n" +
                             "<ol>\n" +
                             "<li><span style=\"line-height: 115%; font-family: calibri, sans-serif; font-size: 12pt; color: #000000;\">No of participants-1 </span></li>\n" +
@@ -916,6 +924,7 @@ public class Technical extends AppCompatActivity {
             events.add(new Event("BEST DESIGNER",
                     "<p style=\"margin-bottom: 0.0001pt;\"><span style=\"font-family: calibri, sans-serif;\"><span style=\"font-size: 12pt; line-height: 115%;\"><span style=\"color: #002060;\"><span style=\"color: #ff0000;\"><strong>CO-ORDINATOR</strong>:&nbsp;</span></span></span><span style=\"font-size: 10pt; line-height: 115%; color: #000000;\">N.RAGHAVENDRA[9533856284]</span></span></p>\n" +
                             "                                            <p style=\"margin-bottom: 0.0001pt;\"><span style=\"font-size: 12pt; line-height: 115%; font-family: calibri, sans-serif; color: #002060;\"><strong><span style=\"color: #ff0000;\">Number of Participants</span></strong>: 1</span></p>\n" +
+                            "<strong>venue : U-309 </strong>"+
                             "                                            <p style=\"margin-bottom: .0001pt;\"><span style=\"font-size: 12pt; line-height: 115%; font-family: calibri, sans-serif; color: #ff0000;\"><strong><u>Rules and Guidelines:</u></strong></span></p>\n" +
                             "                                            <ol>\n" +
                             "                                            <li><span style=\"font-family: calibri, sans-serif; color: #000000;\">No of participants:1</span></li>\n" +
@@ -941,6 +950,7 @@ public class Technical extends AppCompatActivity {
             events.add(new Event("BEST CONCRETE MAKER",
                     " <p style=\"margin-bottom: 0.0001pt;\"><span style=\"font-family: calibri, sans-serif;\"><span style=\"font-size: 12pt; line-height: 115%;\"><span style=\"color: #002060;\"><span style=\"color: #ff0000;\"><strong>CO-ORDINATOR</strong>: <span style=\"font-size: 10pt; line-height: 115%; color: #000000;\">A.K.NILAKANTAM[8096576036]</span></span></span></span></span></p>\n" +
                             "<p style=\"margin-bottom: 0.0001pt;\"><span style=\"font-size: 12pt; line-height: 115%; font-family: calibri, sans-serif; color: #002060;\"><strong><span style=\"color: #ff0000;\">Number of Participants</span></strong>: 1</span></p>\n" +
+                            "<strong>venue : U-113 </strong>"+
                             "<p style=\"margin-bottom: .0001pt;\"><span style=\"font-size: 12pt; line-height: 115%; font-family: calibri, sans-serif; color: #ff0000;\"><strong><u>Rules and Guidelines:</u></strong></span></p>\n" +
                             "<ol>\n" +
                             "<li><span style=\"font-family: calibri, sans-serif; color: #000000;\">The event will be conducted on the day of fest.</span></li>\n" +
@@ -970,6 +980,7 @@ public class Technical extends AppCompatActivity {
                             "                                        <ol>\n" +
                             "                                        <li>Omkar Sai Prasad (79899-33945)</li>\n" +
                             "                                        </ol>\n" +
+                            "<strong>venue : CP - LAB 1 </strong>"+
                             "                                        <p><strong><span style=\"font-size: 14.0pt; font-family: 'Calibri','sans-serif'; color: red;\">Description :</span></strong></p>\n" +
                             "                                        <p><span style=\"font-family: 'Calibri','sans-serif';\">Technothon is a Coding event conducted on the 1st day of the fest. This event is focused to enhance the problem-solving skills of the student. This event is designed to test the basic knowledge in C Programming Language and ranging to the complex problems.</span></p>\n" +
                             "                                        <p><span style=\"font-family: 'Calibri','sans-serif';\">The participants are invited from all the branches with interest in Programming. This event consists of three rounds.</span></p>\n" +
@@ -1011,6 +1022,7 @@ public class Technical extends AppCompatActivity {
                         "<p style=\"line-height: 13.6pt;\"><strong><span style=\"font-size: 14.0pt; font-family: 'Calibri','sans-serif'; color: red;\">Student Co-ordinator</span></strong><span style=\"font-size: 14.0pt; font-family: 'Calibri','sans-serif'; color: red;\">:</span></p>\n" +
                         "<p>K . Bhanu Phani Venkat Ph: 9502305784</p>\n" +
                         "<p>&nbsp;</p>\n" +
+                        "<strong>venue : R-309 </strong>"+
                         "<p><strong><span style=\"font-size: 14.0pt; font-family: 'Calibri','sans-serif'; color: red;\">Description :</span></strong></p>\n" +
                         "<p><span style=\"font-family: 'Calibri','sans-serif';\">Tech synonyms is a modified version of English synonyms with Technical terms . Here the candidate will be asked to find the alternative usage of a device. It is a pen and paper event. This event has only two round, in which the top two members will be awarded.</span></p>\n" +
                         "<p><span style=\"font-family: 'Calibri','sans-serif';\">&nbsp;</span></p>\n" +
@@ -1039,6 +1051,7 @@ public class Technical extends AppCompatActivity {
                         "<p style=\"line-height: 13.6pt;\"><strong><span style=\"font-size: 14.0pt; font-family: 'Calibri','sans-serif'; color: red;\">Student Co-ordinator</span></strong><span style=\"font-size: 14.0pt; font-family: 'Calibri','sans-serif'; color: red;\">:</span></p>\n" +
                         "<p>D.Nikhitha sri Ph: 8008337492</p>\n" +
                         "<p>&nbsp;</p>\n" +
+                        "<strong>venue : R-201 </strong>"+
                         "<p><strong><span style=\"font-size: 14.0pt; font-family: 'Calibri','sans-serif'; color: red;\">Description :</span></strong></p>\n" +
                         "<p><span style=\"font-family: 'Calibri','sans-serif';\">Minute to win it helps the participant by challenging them to perform various challenges in C in just a minute. It consists of five unique rounds. It is a offline event. Each candidate has to perform single, and win the event. Top two members who completed the event within given&nbsp; time will be awarded.</span></p>\n" +
                         "<p><span style=\"font-family: 'Calibri','sans-serif';\">&nbsp;</span></p>\n" +
@@ -1087,6 +1100,7 @@ public class Technical extends AppCompatActivity {
                             "<li><span style=\"font-family: 'Calibri','sans-serif';\">Bhaskar Sai Varma Ph: 7997660066</span></li>\n" +
                             "<li><span style=\"font-family: 'Calibri','sans-serif';\">Satish Ph No-8096167552</span></li>\n" +
                             "</ol>\n" +
+                            "<strong>venue : R-201 </strong>"+
                             "<p><strong><span style=\"font-size: 14.0pt; font-family: 'Calibri','sans-serif'; color: red;\">Description :</span></strong></p>\n" +
                             "<p><span style=\"font-family: 'Calibri','sans-serif';\">Organized with two ROUNDS</span></p>\n" +
                             "<p><strong><span style=\"font-family: 'Calibri','sans-serif';\">Round 1 : </span></strong></p>\n" +
@@ -1109,6 +1123,7 @@ public class Technical extends AppCompatActivity {
                     R.drawable.crossword));
             events.add(new Event("Electrical Animation",
                     "<p><span style=\"font-family: calibri, sans-serif; font-size: 12pt;\"><span style=\"color: #ff0000;\"><strong>CO-ORDINATOR</strong></span>:&nbsp;G.Nagaraju [89198139872]</span></p>\n" +
+                            "<strong> Venue : R-103 </strong>"+
                             "<p><span style=\"font-family: calibri, sans-serif; font-size: 12pt;\"><strong>Number of Participants</strong>: 1</span></p>\n" +
                             "<p><span style=\"font-family: calibri, sans-serif; font-size: 12pt;\"><strong>Description</strong>:</span></p>\n" +
                             "<p><span style=\"font-family: calibri, sans-serif; font-size: 12pt;\">Create any electrical related concept animation video.</span></p>\n" +
@@ -1134,48 +1149,48 @@ public class Technical extends AppCompatActivity {
 
             events.add(new Event("Flying Rockets",
                     " <p><strong class=\"text-danger\"><span style=\"color: #ff0000;\">Co-ordinator</span>: Mr. Srinivasa Rao , Ph:9966309124&nbsp;</strong></p>\n" +
+                            "<strong>venue : Basket Ball Court </strong>"+
                             "<p><br /><strong>Rules:</strong><br />Should be presented at the time of event.<br />Details will be explained at the venue.&nbsp;</p>" +
                             "\t\t<p>\n</p>" +
                             "\t\t<p>\n</p>" +
                             "\t\t<p>\n</p>" +
                             "\t\t\n\n\n\n\n  " ,
                     R.drawable.flying));
-//            events.add(new Event("Clay Moulding",
-//                    "\t<p>\n" +
-//                            "                                            <strong>Event Coordinator: A.S.Nagaraju, Ph:9000323924</strong></p>\n" +
-//                            "\t\t<ul>\n" +
-//                            "" +
-//                            " Open theme but you cannot bring any prints or cell phone pic . or a 3-d model. <br>\n" +
-//                            "" +
-//                            " you can use some add-ons like -ribbon ,feathers, sticks etc.. . <br>\n" +
-//                            "" +
-//                            " No colours . you are not allowed to colour the model in anyway <br>\n" +
-//                            "" +
-//                            " Bring newspaper to clean you table . <br>\n" +
-//                            "" +
-//                            " you will be given a fixed amount of clay and u can&#39;t bring your own clay from your side. <br>\n" +
-//                            "" +
-//                            " Registration fee is 100. <br>\n" +
-//                            "\t\t</ul>\n" +
-//                            "\t\t<p>\n" +
-//                            "  Model must be a innovative </p>\n" +
-//                            "\t\t<p>\n" +
-//                            " Team shall consist of not more than 2 members. There can be multiple teams for the same college. </p>\n" +
-//                            "<ul>\n" +
-//                            "" +
-//                            " Tell me if any non comps are coming. <br>\n" +
-//                            "" +
-//                            "Results declared by the judges will be final <br>\n" +
-//                            "\t\t</ul>\n" +
-//                            "\t\t<p>\n</p>" +
-//                            "\t\t<p>\n</p>" +
-//                            "\t\t<p>\n</p>" +
-//                            "\t\t<p>\n</p>" +
-//                            "\t\n\n\n\n\n\n\n" ,
-//                    R.drawable.claymoulding));
-//
-//
-//
+
+            events.add(new Event("Clay Moulding",
+                    "\t<p>\n" +
+                            " <strong>Event Coordinator: A.S.Nagaraju, Ph:9000323924</strong></p>\n" +
+                            "\t\t<ul>\n" +
+                            "" +
+                            "<strong>venue : U-116 </strong>"+
+                            " Open theme but you cannot bring any prints or cell phone pic . or a 3-d model. <br>\n" +
+                            "" +
+                            " you can use some add-ons like -ribbon ,feathers, sticks etc.. . <br>\n" +
+                            "" +
+                            " No colours . you are not allowed to colour the model in anyway <br>\n" +
+                            "" +
+                            " Bring newspaper to clean you table . <br>\n" +
+                            "" +
+                            " you will be given a fixed amount of clay and u can&#39;t bring your own clay from your side. <br>\n" +
+                            "" +
+                            " Registration fee is 100. <br>\n" +
+                            "\t\t</ul>\n" +
+                            "\t\t<p>\n" +
+                            "  Model must be a innovative </p>\n" +
+                            "\t\t<p>\n" +
+                            " Team shall consist of not more than 2 members. There can be multiple teams for the same college. </p>\n" +
+                            "<ul>\n" +
+                            "" +
+                            " Tell me if any non comps are coming. <br>\n" +
+                            "" +
+                            "Results declared by the judges will be final <br>\n" +
+                            "\t\t</ul>\n" +
+                            "\t\t<p>\n</p>" +
+                            "\t\t<p>\n</p>" +
+                            "\t\t<p>\n</p>" +
+                            "\t\t<p>\n</p>" +
+                            "\t\n\n\n\n\n\n\n" ,
+                    R.drawable.claymoulding));
 
 
 
@@ -1188,14 +1203,19 @@ public class Technical extends AppCompatActivity {
 
 
 
-//            events.add(new Event("Auto CAD",
-//                    "" +
-//                            "                                        <b class=\"text-danger\">Event Co-ordinator: Mr B Anup, Civil, Ph:8143182364 </b><br>\n" +
-//                            "                                        <p> <b> Rules:</b><br>\n" +
-//                            "                                        <p>Time limit: 1 hour</p> \n" +
-//                            "                                        <p>Drawing:- Section, plan, elevation </p>\n" +
-//                            "                                        <p>For Engineering and Diploma students.</p>",
-//                    R.drawable.autocad));
+
+
+
+            events.add(new Event("Auto CAD",
+                    "" +
+                            "                                        <b class=\"text-danger\">Event Co-ordinator: Mr N Bapuji, Civil, Ph:9000397100 </b><br>\n" +
+                            "<strong>venue : U-305 </strong>"+
+                            "                                        <p> <b> Rules:</b><br>\n" +
+                            "                                        <p>Time limit: 1 hour</p> \n" +
+                            "                                        <p>Drawing:- Section, plan, elevation </p>\n" +
+                            "                                        <p>For Engineering and Diploma students.</p>",
+                    R.drawable.autocad));
+
 //            events.add(new Event(
 //                    " Mystery Busters  ",
 //                    "   <p>Event Coordinators: CH.Saranya,D.Prasanth\n" +

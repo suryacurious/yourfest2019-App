@@ -3,9 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/app/app.iml" filepath="$PROJECT_DIR$/app/app.iml" />
-      <module fileurl="file://F:\yourfest2017app-master\yourfest2017app.iml" filepath="F:\yourfest2017app-master\yourfest2017app.iml" />
-      <module fileurl="file://C:\Users\Surya\Downloads\yourfest2k19-master\yourfest2k19-master\yourfest2018.iml" filepath="C:\Users\Surya\Downloads\yourfest2k19-master\yourfest2k19-master\yourfest2018.iml" />
-      <module fileurl="file://$PROJECT_DIR$/yourfest2k19-master.iml" filepath="$PROJECT_DIR$/yourfest2k19-master.iml" />
+      <module fileurl="file://$PROJECT_DIR$/your-fest-2019-App.iml" filepath="$PROJECT_DIR$/your-fest-2019-App.iml" />
     </modules>
   </component>
 </project>

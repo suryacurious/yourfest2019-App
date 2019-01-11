@@ -13,23 +13,21 @@
     tools:context="com.usharama.yourfest2019.activities.SplashScreen">
     <ImageView
         android:id="@+id/iv"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
+        android:layout_width="295dp"
+        android:layout_height="420dp"
         android:layout_weight="1"
         android:src="@drawable/splashscreen1"/>
 
 
     <Button
         android:id="@+id/button_enter"
-        android:layout_width="wrap_content"
+
+        android:layout_width="139dp"
         android:layout_height="wrap_content"
-        android:layout_centerHorizontal="true"
-        android:layout_centerVertical="true"
-        android:padding="4dp"
         android:layout_weight="0"
         android:background="@color/colorOne"
         android:text="Enter"
         android:textSize="36sp"
-        tools:text="Enter" />
+        tools:text="Events" />
 
 </LinearLayout>

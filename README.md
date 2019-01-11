@@ -1,5 +1,9 @@
 # yoUR Fest 2018 Android Application
 This project is the android application which is developed for techno-cultural fest of Usharama College of Engineering and Technology  
 
-You can checkout app https://play.google.com/store/apps/details?id=com.usharama.yourfest
+You can checkout app https://play.google.com/store/apps/details?id=com.usharama.yourfest2019
 
+use the Android studio versio 3.0 canary 3
+
+password : 123456
+key : urcet
